@@ -66,7 +66,7 @@
 
 Avalara helps businesses of all sizes get tax compliance right. We deliver cloud-based solutions that work with existing business applications to calculate tax accurately and file returns automatically.
 
-**Areas:** Tax · Avalara · Accounting
+**Areas:** Tax · Avalara · Accounting · Tax Compliance · Sales Tax · VAT · E‑Invoicing · Accounting Software · Enterprise Software · Business Licensing
 
 ## Avalara on APIs.io
 
@@ -80,21 +80,15 @@ Everything profiled for Avalara is published on APIs.io rather than in this repo
 - [Self-Serve Tariff Classification API](https://apis.io/apis/avalara/self-serve-tariff-classification-api/) — The Avalara Cross Border Tariff Content API classifies products based on provided product information for the specified country of destination, supporting…
 - [License Guidance Order API](https://apis.io/apis/avalara/license-guidance-order-api/) — The Avalara License Guidance Order API enables placing Avalara License Guidance orders and populating questionnaire responses with known business…
 - [Avalara 1099 Forms API](https://apis.io/apis/avalara/avalara-1099-forms-api/) — Create and manage 1099 information returns
-- [Avalara Accounts API](https://apis.io/apis/avalara/avalara-accounts-api/) — Manage AvaTax accounts and license keys
 - [Avalara Addresses API](https://apis.io/apis/avalara/avalara-addresses-api/) — Validate and resolve addresses for tax jurisdiction determination
 - [Avalara AdvancedRules API](https://apis.io/apis/avalara/avalara-advancedrules-api/) — The AdvancedRules API from Avalara — 2 operation(s) for advancedrules.
 - [Avalara Attributes API](https://apis.io/apis/avalara/avalara-attributes-api/) — Manage certificate attributes and custom fields
-- [Avalara Authentication API](https://apis.io/apis/avalara/avalara-authentication-api/) — Token management and authentication
 - [Avalara AvaFileForms API](https://apis.io/apis/avalara/avalara-avafileforms-api/) — The AvaFileForms API from Avalara — 2 operation(s) for avafileforms.
 - [Avalara Batches API](https://apis.io/apis/avalara/avalara-batches-api/) — Submit and manage batch transaction processing
 - [Avalara Business Entities API](https://apis.io/apis/avalara/avalara-business-entities-api/) — Manage business entity records
 - [Avalara CertExpressInvites API](https://apis.io/apis/avalara/avalara-certexpressinvites-api/) — The CertExpressInvites API from Avalara — 3 operation(s) for certexpressinvites.
-- [Avalara Certificates API](https://apis.io/apis/avalara/avalara-certificates-api/) — Manage exemption certificates and CertExpress invitations
 - [Avalara Classification API](https://apis.io/apis/avalara/avalara-classification-api/) — Classify products into HS Codes and tax codes
 - [Avalara Classification Requests API](https://apis.io/apis/avalara/avalara-classification-requests-api/) — Submit and manage product classification requests
-- [Avalara Companies API](https://apis.io/apis/avalara/avalara-companies-api/) — Manage payer company records
-- [Avalara Contacts API](https://apis.io/apis/avalara/avalara-contacts-api/) — Manage company contacts
-- [Avalara Customers API](https://apis.io/apis/avalara/avalara-customers-api/) — Manage customer records and their certificate associations
 - [Avalara Customization API](https://apis.io/apis/avalara/avalara-customization-api/) — Manage tax profiles, exemptions, and overrides
 - [Avalara Definitions API](https://apis.io/apis/avalara/avalara-definitions-api/) — Query tax content definitions, rates, and jurisdictions
 - [Avalara DistanceThresholds API](https://apis.io/apis/avalara/avalara-distancethresholds-api/) — The DistanceThresholds API from Avalara — 3 operation(s) for distancethresholds.
@@ -113,7 +107,6 @@ Everything profiled for Avalara is published on APIs.io rather than in this repo
 - [Avalara Items API](https://apis.io/apis/avalara/avalara-items-api/) — Manage product items and their tax classification
 - [Avalara JurisdictionOverrides API](https://apis.io/apis/avalara/avalara-jurisdictionoverrides-api/) — The JurisdictionOverrides API from Avalara — 3 operation(s) for jurisdictionoverrides.
 - [Avalara Licenses API](https://apis.io/apis/avalara/avalara-licenses-api/) — Manage excise licenses
-- [Avalara Locations API](https://apis.io/apis/avalara/avalara-locations-api/) — Manage company locations and jurisdictions
 - [Avalara Lookup API](https://apis.io/apis/avalara/avalara-lookup-api/) — Look up service and transaction type information
 - [Avalara Mandates API](https://apis.io/apis/avalara/avalara-mandates-api/) — Query e-invoicing mandate definitions
 - [Avalara MultiDocument API](https://apis.io/apis/avalara/avalara-multidocument-api/) — Multi-document transaction management
@@ -132,11 +125,9 @@ Everything profiled for Avalara is published on APIs.io rather than in this repo
 - [Avalara Returns API](https://apis.io/apis/avalara/avalara-returns-api/) — Manage and file VAT returns
 - [Avalara Settings API](https://apis.io/apis/avalara/avalara-settings-api/) — Manage company settings
 - [Avalara Subscriptions API](https://apis.io/apis/avalara/avalara-subscriptions-api/) — Query account subscriptions
-- [Avalara Tax Calculation API](https://apis.io/apis/avalara/avalara-tax-calculation-api/) — Calculate Brazilian taxes on transactions
 - [Avalara Tax Determination API](https://apis.io/apis/avalara/avalara-tax-determination-api/) — Calculate excise taxes on transactions
 - [Avalara Tax Rates API](https://apis.io/apis/avalara/avalara-tax-rates-api/) — Look up lodging tax rates by location
 - [Avalara TaxContent API](https://apis.io/apis/avalara/avalara-taxcontent-api/) — The TaxContent API from Avalara — 5 operation(s) for taxcontent.
-- [Avalara Transactions API](https://apis.io/apis/avalara/avalara-transactions-api/) — Manage tax transactions
 - [Avalara Upcs API](https://apis.io/apis/avalara/avalara-upcs-api/) — The Upcs API from Avalara — 3 operation(s) for upcs.
 - [Avalara UserDefinedFields API](https://apis.io/apis/avalara/avalara-userdefinedfields-api/) — The UserDefinedFields API from Avalara — 2 operation(s) for userdefinedfields.
 - [Avalara Users API](https://apis.io/apis/avalara/avalara-users-api/) — The Users API from Avalara — 5 operation(s) for users.
@@ -144,9 +135,18 @@ Everything profiled for Avalara is published on APIs.io rather than in this repo
 - [Avalara W-9 Forms API](https://apis.io/apis/avalara/avalara-w-9-forms-api/) — Collect and manage W-9 forms
 - [Avalara Age Verification API](https://apis.io/apis/avalara/avalara-age-verification-api/) — The Age Verification API from Avalara — 1 operation(s) for age verification.
 - [Avalara Shipping Verification API](https://apis.io/apis/avalara/avalara-shipping-verification-api/) — The Shipping Verification API from Avalara — 3 operation(s) for shipping verification.
+- [Avalara Accounts API](https://apis.io/apis/avalara/avalara-accounts-api/) — Manage AvaTax accounts and license keys
+- [Avalara Authentication API](https://apis.io/apis/avalara/avalara-authentication-api/) — Token management and authentication
+- [Avalara Certificates API](https://apis.io/apis/avalara/avalara-certificates-api/) — Manage exemption certificates and CertExpress invitations
+- [Avalara Companies API](https://apis.io/apis/avalara/avalara-companies-api/) — Manage payer company records
+- [Avalara Contacts API](https://apis.io/apis/avalara/avalara-contacts-api/) — Manage company contacts
+- [Avalara Customers API](https://apis.io/apis/avalara/avalara-customers-api/) — Manage customer records and their certificate associations
 - [Avalara Data Sources API](https://apis.io/apis/avalara/avalara-data-sources-api/) — The Data Sources API from Avalara — 3 operation(s) for data sources.
+- [Avalara Locations API](https://apis.io/apis/avalara/avalara-locations-api/) — Manage company locations and jurisdictions
+- [Avalara Tax Calculation API](https://apis.io/apis/avalara/avalara-tax-calculation-api/) — Calculate Brazilian taxes on transactions
 - [Avalara Tax Codes API](https://apis.io/apis/avalara/avalara-tax-codes-api/) — The Tax Codes API from Avalara — 3 operation(s) for tax codes.
 - [Avalara Tax Rules API](https://apis.io/apis/avalara/avalara-tax-rules-api/) — Manage tax rules and overrides for companies
+- [Avalara Transactions API](https://apis.io/apis/avalara/avalara-transactions-api/) — Manage tax transactions
 
 ### Published properties
 
@@ -181,12 +181,6 @@ Individual events and webhooks the provider emits.
 
 - [certcapture/change-notifications](https://apis.io/channels/avalara/certcapture-change-notifications/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/avalara/](https://apis.io/graphqls/avalara/avalara-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -199,7 +193,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Avalara Agentic Access](https://apis.io/agentic-access/avalara/avalara-agentic-access/)
 
-#### JSON Schema (273)
+#### JSON Schema (365)
 
 The data models the API reads and writes.
 
@@ -213,22 +207,22 @@ The data models the API reads and writes.
 - [W9RequestResponse](https://apis.io/schemas/avalara/1099-w9-w9-request-response/)
 - [Registration](https://apis.io/schemas/avalara/activation-service-registration/)
 - [RegistrationList](https://apis.io/schemas/avalara/activation-service-registration-list/)
+- [AccountModel](https://apis.io/schemas/avalara/avalara-account-model/)
+- [AccountRegistration](https://apis.io/schemas/avalara/avalara-account-registration/)
+- [AccountResponse](https://apis.io/schemas/avalara/avalara-account-response/)
 - [AccountModel](https://apis.io/schemas/avalara/avalara-accountmodel/)
 - [AccountRegistration](https://apis.io/schemas/avalara/avalara-accountregistration/)
 - [AccountResponse](https://apis.io/schemas/avalara/avalara-accountresponse/)
+- [AddressResolutionModel](https://apis.io/schemas/avalara/avalara-address-resolution-model/)
+- [AddressValidationInfo](https://apis.io/schemas/avalara/avalara-address-validation-info/)
 - [AddressInfo](https://apis.io/schemas/avalara/avalara-addressinfo/)
 - [AddressResolutionModel](https://apis.io/schemas/avalara/avalara-addressresolutionmodel/)
 - [AddressValidationInfo](https://apis.io/schemas/avalara/avalara-addressvalidationinfo/)
+- [AdjustTransactionModel](https://apis.io/schemas/avalara/avalara-adjust-transaction-model/)
 - [AdjustTransactionModel](https://apis.io/schemas/avalara/avalara-adjusttransactionmodel/)
-- [BatchModel](https://apis.io/schemas/avalara/avalara-batchmodel/)
-- [BrazilCompany](https://apis.io/schemas/avalara/avalara-brazilcompany/)
-- [BrazilParty](https://apis.io/schemas/avalara/avalara-brazilparty/)
-- [BrazilTaxDetail](https://apis.io/schemas/avalara/avalara-braziltaxdetail/)
-- [BusinessEntity](https://apis.io/schemas/avalara/avalara-businessentity/)
-- [CalcAdjRequest](https://apis.io/schemas/avalara/avalara-calcadjrequest/)
-- [CalcTaxesRequest](https://apis.io/schemas/avalara/avalara-calctaxesrequest/)
-- [CalcTaxesResponse](https://apis.io/schemas/avalara/avalara-calctaxesresponse/)
-- …and 248 more published on APIs.io
+- [AgeVerifyRequest](https://apis.io/schemas/avalara/avalara-age-verify-request/)
+- [AgeVerifyResult](https://apis.io/schemas/avalara/avalara-age-verify-result/)
+- …and 340 more published on APIs.io
 
 #### JSON Structure (133)
 
@@ -366,12 +360,13 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Avalara Customers Api Phrasing Overlay](https://apis.io/overlays/avalara/avalara-customers-api-phrasing-overlay/)
 - …and 59 more published on APIs.io
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Avalara — asyncapi rules](https://apis.io/rules/avalara/avalara-asyncapi-spectral-rules/)
 - [Avalara — jsonschema rules](https://apis.io/rules/avalara/avalara-jsonschema-spectral-rules/)
+- [Avalara API Rules](https://apis.io/rules/avalara/avalara-rules/)
 - [Avalara API Rules](https://apis.io/rules/avalara/avalara-spectral-rules/)
 
 #### Security (3)
@@ -414,6 +409,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.avalara.com/)
 - [Documentation](https://developer.avalara.com/api-reference/)
 - [Getting started](https://developer.avalara.com/avatax/dev-guide/)
+- [API reference](https://developer.avalara.com/api-reference/)
 - [Pricing](https://www.avalara.com/us/en/products/pricing.html)
 - [Support](https://help.avalara.com)
 - [Changelog](https://developer.avalara.com/patch-notes/)
