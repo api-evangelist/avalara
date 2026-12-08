@@ -141,10 +141,10 @@ Everything profiled for Avalara is published on APIs.io rather than in this repo
 - [Avalara Companies API](https://apis.io/apis/avalara/avalara-companies-api/) — Manage payer company records
 - [Avalara Contacts API](https://apis.io/apis/avalara/avalara-contacts-api/) — Manage company contacts
 - [Avalara Customers API](https://apis.io/apis/avalara/avalara-customers-api/) — Manage customer records and their certificate associations
-- [Avalara Data Sources API](https://apis.io/apis/avalara/avalara-data-sources-api/) — The Data Sources API from Avalara — 3 operation(s) for data sources.
+- [Avalara Data Sources API](https://apis.io/apis/avalara/avalara-data-sources-api/) — The Data Sources API from Avalara, for data sources.
 - [Avalara Locations API](https://apis.io/apis/avalara/avalara-locations-api/) — Manage company locations and jurisdictions
 - [Avalara Tax Calculation API](https://apis.io/apis/avalara/avalara-tax-calculation-api/) — Calculate Brazilian taxes on transactions
-- [Avalara Tax Codes API](https://apis.io/apis/avalara/avalara-tax-codes-api/) — The Tax Codes API from Avalara — 3 operation(s) for tax codes.
+- [Avalara Tax Codes API](https://apis.io/apis/avalara/avalara-tax-codes-api/) — The Tax Codes API from Avalara, for tax codes.
 - [Avalara Tax Rules API](https://apis.io/apis/avalara/avalara-tax-rules-api/) — Manage tax rules and overrides for companies
 - [Avalara Transactions API](https://apis.io/apis/avalara/avalara-transactions-api/) — Manage tax transactions
 
@@ -422,18 +422,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 69.9** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 69.3** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 61.7 |
-| Contract quality | 66.2 |
+| Contract quality | 66.4 |
 | Contract governance | 45.5 |
-| Operational transparency | 42.1 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 69.0 |
-| Access clarity | 92.1 |
+| Access clarity | 95.7 |
 
-**Agent readiness 44.6** — agent-ready (gated down from agent-native)
+**Agent readiness 45.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -446,10 +446,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -458,8 +458,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/avalara/](https://apis.io/providers/avalara/).
 
